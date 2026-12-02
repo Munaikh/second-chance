@@ -1,14 +1,20 @@
 # Raise
 
-A kinder path through financial setbacks. A voice and chat first Flutter companion for the NatWest hackathon: **Prepare → Support → Grow**.
+Raise helps people see when money might run short, explore their options, and
+plan a next step with Cloudy, a voice and chat companion. Built in Flutter for
+the NatWest hackathon.
 
-Cloudy, an animated cloud, lives on Home and peeks over a draggable financial sheet. Controlled Lottie segments give Cloudy a gentle idle blink, attentive listening and expressive speaking; reduced motion freezes the character. Talk by tapping Cloudy or the microphone, or type into the persistent composer. A Motor spring moves the sheet away and carries Cloudy into the conversation header. Drag the sheet up for forecast, support and savings; every destination is available there. All customer records are synthetic; all amounts are GBP.
+| Home | Forecast explorer | Expected vs actual |
+| --- | --- | --- |
+| <a href="docs/media/raise-home.jpg"><img src="docs/media/raise-home.jpg" width="216" alt="Raise home with Cloudy, a demo balance of £485, and an expected £180 gap"></a> | <a href="docs/media/raise-forecast.jpg"><img src="docs/media/raise-forecast.jpg" width="216" alt="Interactive Forecast Explorer inside a Cloudy conversation, showing a chart and the projected shortfall"></a> | <a href="docs/media/raise-expected-vs-actual.jpg"><img src="docs/media/raise-expected-vs-actual.jpg" width="216" alt="Expected versus actual balance chart with a selected date and both values shown"></a> |
+| See the upcoming gap and choose where to start. | Explore how a change in income or spending shifts the forecast. | Compare a reconstructed estimate with the demo account's recorded balances. |
 
-Voice mode gives Cloudy the upper two-thirds of the screen, with Mute, End, Chat and a scrolling transcript below. Chat switches presentation while preserving the session and draft. The financial sheet puts four labelled tasks first: Forecast, Expected vs actual, Get support and Savings goal; large text uses a single column.
+Tap Cloudy to talk or type a question. Switch between voice and chat without
+losing the session or draft. In the conversation, Cloudy can show an interactive
+chart, help you set a savings goal, or prepare a support request you can review
+and copy. The demo uses synthetic UK financial data.
 
-Cloudy can carry out requests through four client tools: model a what-if, prepare a real n8n support plan and editable draft, create a savings goal, and compare historical balances. Results appear inside the conversation. Existing goals and drafts require confirmation before replacement; recorded savings are preserved. These actions do not transfer money or send requests externally.
-
-A fifth tool, `show_ui`, generates native interfaces in the conversation: charts, live metrics, scenario sliders, goal forms, checklists and choice buttons. Try **Explore my forecast** or **Plan a little buffer** on Home, or ask Cloudy to build a view. Financial values come from the app; Apply and Save use its existing validated actions. Generated panels live in the conversation; saved goals and drafts retain their usual persistence.
+[Three-minute demo and pitch](docs/DEMO.md)
 
 ## Run
 
